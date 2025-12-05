@@ -1,0 +1,435 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>El Rincón del Chef</title>
+    <!-- Tipografías -->
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Montserrat:wght@300;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/estilo.css">
+</head>
+<body>
+<!-- ============================================================
+     PROYECTO REALIZADO POR EL EQUIPO:
+     
+     - María Isabel (Líder): estructura general, texto, diseño general, secciones completas.
+     - Dayelin de los Santos: menú + logo.
+     - Liliana: carrusel + fotos de postres.
+     - Robinson: sección de reservaciones.
+
+     ESTE HTML ES EXACTAMENTE EL MISMO QUE ENVIÓ MARÍA ISABEL.
+============================================================ -->
+
+<!-- ============================================================
+     MENÚ + LOGO (REALIZADO POR: Dayelin de los Santos)
+============================================================ -->
+<header class="site-header">
+
+    <div class="logo">
+        <img src="imagenes/logo.jpg" alt="Logo del Restaurante">
+        <h1>EL RINCÓN DEL CHEF</h1>
+    </div>
+
+    <button id="btn-menu" class="hamburger">☰</button>
+
+    <nav id="menu" class="main-nav">
+        <ul>
+            <li><a href="#inicio">Inicio</a></li>
+            <li><a href="#bebidas">Bebidas</a></li>
+            <li><a href="#platos">Platos Fuertes</a></li>
+            <li><a href="#postres">Postres</a></li>
+            <li><a href="#reservaciones">Reservaciones</a></li>
+            <li><a href="#contacto">Contacto</a></li>
+        </ul>
+    </nav>
+
+</header>
+
+<div class="space"></div>
+
+<!-- ============================================================
+     QUIÉNES SOMOS (REALIZADO POR: María Isabel)
+============================================================ -->
+<section id="inicio" class="sobre-nosotros">
+
+    <h2>¿Quiénes Somos?</h2>
+    <p>
+        El Rincón del Chef es un restaurante dominicano que celebra lo mejor de nuestra gastronomía.
+    </p>
+
+    <p class="especial">
+        Aquí disfrutarás platos auténticos, bebidas tropicales y recetas tradicionales llenas de sabor.
+    </p>
+
+    <p>
+        Queremos que cada visita sea una experiencia inolvidable para ti y tu familia.
+    </p>
+
+</section>
+
+<!-- ============================================================
+     BEBIDAS (REALIZADO POR: María Isabel)
+============================================================ -->
+<section id="bebidas" class="menu-section">
+
+    <h2>Bebidas de Nuestro Lugar</h2>
+    <p class="intro">
+        Disfruta de nuestras bebidas tropicales, refrescantes y 100% dominicanas.
+        Estos son nuestros jugos más pedidos:
+    </p>
+
+    <div class="items-container">
+
+        <div class="item">
+            <img src="imagenes/morir soñando.jpg" alt="Morir Soñando">
+            <h3>Morir Soñando</h3>
+            <p>Dulce y cremosa. La favorita del país.</p>
+        </div>
+
+        <div class="item">
+            <img src="imagenes/jugo de tamarindo.jpeg" alt="Tamarindo">
+            <h3>Jugo de Tamarindo</h3>
+            <p>Refrescante y ligeramente ácido.</p>
+        </div>
+
+        <div class="item">
+            <img src="imagenes/jugo de chinola.jpg" alt="Chinola">
+            <h3>Jugo de Chinola</h3>
+            <p>Natural, dulce y tropical.</p>
+        </div>
+
+        <div class="item">
+            <img src="imagenes/batida de lechosa.jpg" alt="Lechosa">
+            <h3>Batida de Lechosa</h3>
+            <p>Cremosa y tradicional.</p>
+        </div>
+
+        <div class="item">
+            <img src="imagenes/jugo de piña.webp" alt="Piña">
+            <h3>Jugo de Piña</h3>
+            <p>Tropical y refrescante.</p>
+        </div>
+
+        <div class="item">
+            <img src="imagenes/batida de fresa.png" alt="Fresa">
+            <h3>Batida de Fresa</h3>
+            <p>Dulce, fría y deliciosa.</p>
+        </div>
+
+        <div class="item">
+            <img src="imagenes/licuado_de_banana.jpg" alt="Guineo">
+            <h3>Batida de Guineo</h3>
+            <p>Suave, cremosa y energética.</p>
+        </div>
+
+        <div class="item">
+            <img src="imagenes/limonada.jpg" alt="Limonada">
+            <h3>Limonada Natural</h3>
+            <p>Perfecta para cualquier plato.</p>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ============================================================
+     PLATOS FUERTES (REALIZADO POR: María Isabel)
+============================================================ -->
+<section id="platos" class="menu-section">
+
+    <h2>Platos Fuertes</h2>
+    <p class="intro">
+        Nuestros platos más pedidos, llenos de tradición y sabor:
+    </p>
+
+    <div class="items-container">
+
+        <div class="item">
+            <img src="imagenes/la-bandera-dominicana.jpg" alt="La Bandera">
+            <h3>La Bandera Dominicana</h3>
+            <p>Arroz, habichuelas y carne guisada.</p>
+        </div>
+
+        <div class="item">
+            <img src="imagenes/magú-con los 3 golpes.jpg" alt="Mangú">
+            <h3>Mangú con los 3 Golpes</h3>
+            <p>Queso frito, salami y huevo.</p>
+        </div>
+
+        <div class="item">
+            <img src="imagenes/pollo frito con frito.jpeg" alt="Pollo Frito">
+            <h3>Pollo Frito con Tostones</h3>
+            <p>Crocante y jugoso.</p>
+        </div>
+
+        <div class="item">
+            <img src="imagenes/sancocho domi.webp" alt="Sancocho">
+            <h3>Sancocho Dominicano</h3>
+            <p>El rey de los platos típicos.</p>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ============================================================
+     CARRUSEL (REALIZADO POR: Liliana)
+============================================================ -->
+<h2 class="titulo-carrusel">Platos emblemáticos de la República Dominicana.</h2>
+
+<div class="carousel">
+
+    <div class="slide active">
+        <img src="imagenes/mangu 2.jfif" alt="Mangú dominicano">
+        <div class="caption">Mangú dominicano con los 3 golpes</div>
+    </div>
+
+    <div class="slide">
+        <img src="imagenes/bandera dominicana3.jfif" alt="La Bandera">
+        <div class="caption">La Bandera Dominicana</div>
+    </div>
+
+    <div class="slide">
+        <img src="imagenes/chikenfrie.jfif" alt="Pollo frito">
+        <div class="caption">Pollo frito dominicano</div>
+    </div>
+
+    <div class="slide">
+        <img src="imagenes/sancocho1.jfif" alt="Sancocho">
+        <div class="caption">Sancocho Dominicano</div>
+    </div>
+
+    <button class="btn prev" onclick="prevSlide()">❮</button>
+    <button class="btn next" onclick="nextSlide()">❯</button>
+
+</div>
+
+<!-- ============================================================
+     POSTRES (REALIZADO POR: María Isabel)
+     LAS FOTOS LAS ENVIÓ: Liliana
+============================================================ -->
+<section id="postres" class="menu-section">
+
+    <h2>Postres Dominicanos</h2>
+    <p class="intro">
+        Endulza tu visita con nuestros deliciosos postres artesanales.  
+        Estos son algunos de los favoritos de nuestros clientes:
+    </p>
+
+    <div class="items-container">
+
+        <div class="item">
+            <img src="imagenes/tres leches.png" alt="Tres Leches">
+            <h3>Tres Leches</h3>
+            <p>Suave, dulce y esponjoso. Un clásico que nunca falla.</p>
+        </div>
+
+        <div class="item">
+            <img src="imagenes/dulce de coco.png" alt="Dulce de Coco">
+            <h3>Dulce de Coco</h3>
+            <p>Tradición pura dominicana, hecho con coco fresco.</p>
+        </div>
+
+        <div class="item">
+            <img src="imagenes/habicuela con dulce.jpeg" alt="Habichuelas con Dulce">
+            <h3>Habichuelas con Dulce</h3>
+            <p>El postre más icónico de la Semana Santa en RD.</p>
+        </div>
+
+        <div class="item">
+            <img src="imagenes/leche cortada.jpeg" alt="Leche Cortada">
+            <h3>Leche Cortada</h3>
+            <p>Un sabor tradicional que transporta a la infancia.</p>
+        </div>
+
+        <div class="item">
+            <img src="imagenes/majarete.jpeg" alt="Majarete">
+            <h3>Majarete</h3>
+            <p>Suave, cremoso y hecho con maíz. ¡Pura delicia!</p>
+        </div>
+
+        <div class="item">
+            <img src="imagenes/brownie.jpeg" alt="Brownie">
+            <h3>Brownie</h3>
+            <p>Chocolate intenso y textura perfecta. Ideal para los amantes del dulce.</p>
+        </div>
+
+<div class="item">
+    <img src="imagenes/chaca.webp" alt="Chacá">
+    <h3>Chacá</h3>
+    <p>Postre tradicional dominicano hecho a base de maíz y leche.</p>
+</div>
+
+
+</section>
+
+<!-- ============================================================
+     GALERÍA (REALIZADO POR: María Isabel)
+============================================================ -->
+<section id="galeria" class="galeria-section">
+
+    <h2>Galería del Restaurante</h2>
+    <p class="intro">
+        Así luce nuestro hermoso restaurante. Ambiente cálido, tropical y perfecto
+        para disfrutar de nuestros sabores dominicanos.
+    </p>
+
+    <div class="galeria-grid">
+
+        <!-- IMAGEN 1 -->
+        <a href="#img1">
+            <img src="imagenes/mesa familiar.webp" alt="Restaurante 1">
+        </a>
+        <!-- Lightbox -->
+        <div class="lightbox" id="img1">
+            <a href="#galeria" class="close">✖</a>
+            <img src="imagenes/mesa familiar.webp">
+        </div>
+
+        <!-- IMAGEN 2 -->
+        <a href="#img2">
+            <img src="imagenes/personas brindando.jpg" alt="Restaurante 2">
+        </a>
+        <div class="lightbox" id="img2">
+            <a href="#galeria" class="close">✖</a>
+            <img src="imagenes/personas brindando.jpg">
+        </div>
+
+        <!-- IMAGEN 3 -->
+        <a href="#img3">
+            <img src="imagenes/mas mesas.jpg" alt="Restaurante 3">
+        </a>
+        <div class="lightbox" id="img3">
+            <a href="#galeria" class="close">✖</a>
+            <img src="imagenes/mas mesas.jpg">
+        </div>
+
+        <!-- IMAGEN 5 -->
+        <a href="#img5">
+            <img src="imagenes/persona sirviendo.jpg" alt="Restaurante 5">
+        </a>
+        <div class="lightbox" id="img5">
+            <a href="#galeria" class="close">✖</a>
+            <img src="imagenes/persona sirviendo.jpg">
+        </div>
+
+        <!-- IMAGEN 6 -->
+        <a href="#img6">
+            <img src="imagenes/mesa sentral.png" alt="Restaurante 6">
+        </a>
+        <div class="lightbox" id="img6">
+            <a href="#galeria" class="close">✖</a>
+            <img src="imagenes/mesa sentral.png">
+        </div>
+
+        <!-- IMAGEN 7 -->
+        <a href="#img7">
+            <img src="imagenes/parte de las mesas.jpg" alt="Restaurante 7">
+        </a>
+        <div class="lightbox" id="img7">
+            <a href="#galeria" class="close">✖</a>
+            <img src="imagenes/parte de las mesas.jpg">
+        </div>
+
+    </div>
+</section>
+
+<section class="mensaje-final">
+    <h2>¡Esto es solo una probadita!</h2>
+
+    <p>
+        Estos no son los únicos platos que tenemos.  
+        Contamos con una gran variedad de comidas típicas dominicanas,
+        postres irresistibles y más bebidas tropicales que te encantarán.
+    </p>
+
+    <p class="especial-mensaje">
+        Para vivir la experiencia completa, debes visitarnos y descubrir por ti mismo
+        el gran menú variado que tenemos preparado especialmente para ti.
+    </p>
+
+    <h3 class="llamado">
+        ¿Qué esperas para reservar tu mesa?
+    </h3>
+</section>
+
+<!-- ============================================================
+     RESERVACIONES (REALIZADO POR: Robinson)
+============================================================ -->
+<section id="reservaciones" class="reservacion-section">
+
+    <div class="reservacion-container">
+
+        <h2>Reserva tu Mesa – El Rincón Del Chef</h2>
+
+        <p>
+            En El Rincón Del Chef queremos que cada visita sea especial.  
+            ¡Será un placer atenderte!
+        </p>
+
+        <form action="php/registrar.php" method="post">
+
+            <label>Nombre completo:</label>
+            <input type="text" name="nombre" required>
+
+            <label>Correo electrónico:</label>
+            <input type="email" name="email" required>
+
+            <label>Teléfono:</label>
+            <input type="tel" name="telefono" required>
+
+            <label>Fecha de la reserva:</label>
+            <input type="date" name="fecha" required>
+
+            <label>Hora:</label>
+            <input type="time" name="hora" required>
+
+            <label>Número de personas:</label>
+            <input type="number" name="personas" min="1" required>
+
+            <label>Mensaje o petición especial:</label>
+            <textarea name="mensaje"></textarea>
+
+            <button type="submit">Reservar</button>
+
+        </form>
+ 
+    </div>    
+ 
+ 
+</section>
+
+<!-- ============================================================
+     FOOTER (REALIZADO POR: María Isabel)
+============================================================ -->
+<footer id="contacto" class="footer">
+
+    <div class="footer-contenido">
+
+        <h2 class="footer-titulo">El Rincón del Chef</h2>
+
+        <p class="footer-desc">
+            Sabores auténticos, ambiente dominicano y un servicio hecho con amor.
+        </p>
+
+        <div class="footer-contacto">
+            <p>Laboramos de Lunes a Domingos</p>
+            <P>Horiarios: 9:00: am a 12:00 am</P>
+            <p>📞 (809) 555-1234</p>
+            <p>📱 WhatsApp: +1 (829) 444-9876</p>
+            <p>📩 contacto@rincondelchef.com</p>
+            <p>📍 Calle Duarte #45, Santo Domingo, RD</p>
+        </div>
+
+        <p class="copy">© 2025 El Rincón del Chef — Todos los derechos reservados.</p>
+
+    </div>
+
+</footer>
+
+<script src="js/rincon.js"></script>
+
+</body>
+</html>
+
+
